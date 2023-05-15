@@ -13,8 +13,8 @@ git config --global user.name "myname"
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/bcc5faf8-6544-46b1-b24f-28472efe9b62)
 
-3. 그러면 폴더내의 파일들이 `Changes`에 표시됩니다. 이때 파일탭 상단에 `U`가 표시됩니다.(Untracked 되었다는 표시입니다.)
- 
+3. 그러면 폴더내의 파일들이 `Changes`에 표시됩니다. 이때 파일탭등 파일정보에 `U`가 표시됩니다.(Untracked 되었다는 표시입니다.)
+# 이미지에 강조 추가 필요
 ![image](https://github.com/tango1202/language_test/assets/133472501/4e4cfd29-c92f-4821-b4b6-5bd0025e9379)
 
 4. .vscode폴더의 파일들과 exe파일은 관리할 필요가 없으므로, `.gitignore`에 작성하여 제외시킵니다. `EXPLORER` 에서 `New File`(
