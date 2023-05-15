@@ -17,9 +17,9 @@ git config --global user.name "myname"
  
 ![image](https://github.com/tango1202/language_test/assets/133472501/4e4cfd29-c92f-4821-b4b6-5bd0025e9379)
 
-4. .vscode폴더의 파일들과 exe파일은 관리할 필요가 없으므로, `.gitignore`에 작성하여 제외시킵니다. `EXPLORER` 에서 root 폴더에 `New File`(
+4. .vscode폴더의 파일들과 exe파일은 관리할 필요가 없으므로, `.gitignore`에 작성하여 제외시킵니다. `EXPLORER` 에서 `New File`(
 ![image](https://github.com/tango1202/language_test/assets/133472501/4a8f190a-134f-4f5e-bc5e-a3b43828e4e5)
-) 을 선택하여 새파일을 생성하고, 하기와 같이 파일명을 `.gitignore`로 작성후 하기 내용을 작성후 저장합니다.
+) 을 선택하여 새파일을 생성하고, 파일명을 `.gitignore`로 작성후 하기 내용을 작성후 저장합니다.(`.gitignore`파일은 root 폴더에 작성해야 합니다.)
 
 ```ini
 .vscode/
