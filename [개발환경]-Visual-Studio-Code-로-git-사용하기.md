@@ -52,7 +52,7 @@ git config --global user.name "myname"
 
 # 수정 파일 비교
 
-1. `main.cpp` 파일을 하기와 같이 수정하고 저장합니다. 이때 파일탭 상단에 `M`가 표시됩니다.(Modified 되었다는 표시입니다.) 또한 `Source Control`에서 `main.cpp` 파일을 선택하면, 수정된 코드를 비교하여 확인할 수 있습니다.(왼쪽은 commit된 곳의 파일, 오른쪽은 현재 Working Tree에서 수정된 파일)
+1. `main.cpp` 파일을 하기와 같이 수정하고 저장합니다. 이때 파일탭 상단에 `M`이 표시됩니다.(Modified 되었다는 표시입니다.) 또한 `Source Control`에서 `main.cpp` 파일을 선택하면, 수정된 코드를 비교하여 확인할 수 있습니다.(왼쪽은 commit된 곳의 파일, 오른쪽은 현재 Working Tree에서 수정된 파일)
 
 ```cpp
 #include <iostream>
