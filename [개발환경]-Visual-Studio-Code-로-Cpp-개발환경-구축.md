@@ -37,7 +37,7 @@ Visual Studio Code 에서 C++ 을 사용하려면, MinGW(GNU C++)와 C/C++ Exten
 ![image](https://github.com/tango1202/cppTest/assets/133472501/04b71b8d-971d-401f-96b4-9ff94541e706)
 
 
-# C++ 코드 작성
+# C++ 코드 작성과 빌드 구성
 1. `File/Open Folder` 를 실행하여 작업 폴더를 엽니다.
 
 ![image](https://github.com/tango1202/cppTest/assets/133472501/d2e4130b-5668-4333-b4c4-49f1e472526c)
