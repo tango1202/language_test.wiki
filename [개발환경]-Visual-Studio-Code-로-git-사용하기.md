@@ -26,7 +26,7 @@ git config --global user.name "myname"
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/2001d348-029e-47ba-a107-0625e6258135)
 
-5. `Source Control`을 확인하면, `.gitignore` 와 `main.cpp`만 Untracked로 관리되는 걸 확인할 수 있습니다.
+5. `Source Control`을 확인하면, 불필료한 파일들은 관리대상에서 제외되고, `.gitignore` 와 `main.cpp`만 Untracked로 관리되는 걸 확인할 수 있습니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/a63e853b-a7f6-4c86-b04b-d5b14d412a7b)
 
