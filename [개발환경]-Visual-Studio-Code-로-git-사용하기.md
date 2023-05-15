@@ -42,7 +42,7 @@ git config --global user.name "myname"
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/89a6894a-b424-4633-9294-691ba1c8566e)
 
-3. `Commit`을 위해서는 상단 메시지를 입력하고 `Commit` 버튼을 클릭합니다.(메시지를 입력하지 않으면 커밋 메시지 에디터가 표시됩니다.) 
+3. 상단 메시지를 입력하고 `Commit` 버튼을 클릭합니다.(메시지를 입력하지 않으면 커밋 메시지 에디터가 표시됩니다.) 
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/7e818160-f33b-4bea-82b7-8d68f5206ab2)
 
