@@ -94,7 +94,7 @@ int main() {
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/10d0bff3-f177-4a00-9744-7d7df2009630)
 
-2. `View\Command Palette`(Ctrl+Shift+P) 를 실행하고, `Git View History(git log)`를 실행합니다. 그러면, 하기와 같이 커밋 목록이 표시되고, 특정 커밋을 선택하면, 커밋된 파일 목록이 나타납니다.
+2. `View\Command Palette`(Ctrl+Shift+P) 를 실행하고, `Git View History(git log)`를 실행합니다. 그러면, 하기와 같이 커밋 목록이 표시됩니다. 목록에서 특정 커밋을 선택하면, 커밋된 파일 목록이 나타납니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/b335f816-65c3-4e3f-870b-87226b4513a6)
 
