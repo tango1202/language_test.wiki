@@ -32,7 +32,7 @@ git config --global user.name "myname"
 
 # Git 기본사용(add, commit)
 
-1. 파일을 `add`를 하기 위해서는(`staged`상태로 전환) `+` 버튼을 클릭합니다.
+1. 파일을 `add`(`staged`상태로 전환) 하기 위해서는 `+` 버튼을 클릭합니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/10e2bb47-4df0-4c3d-b430-a773001534ba)
 
