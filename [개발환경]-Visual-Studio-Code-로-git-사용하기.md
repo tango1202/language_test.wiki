@@ -98,7 +98,7 @@ int main() {
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/b335f816-65c3-4e3f-870b-87226b4513a6)
 
-3. 하기 메뉴를 통해파일 내용 보기(View), 작업공간 파일과 비교하기(Workspace)등을 수행할 수 있습니다.
+3. 하기 메뉴를 통해 파일 내용 보기(View), 작업공간 파일(Working Tree)과 비교하기(Workspace)등을 수행할 수 있습니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/08e132fc-4c57-46d2-8cee-18fe450d4553)
 
