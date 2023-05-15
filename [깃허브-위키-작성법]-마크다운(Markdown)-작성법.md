@@ -147,7 +147,7 @@ ___
 
 1. 원하는 이미지를 클립보드에 복사
 
-2. Github 이슈 탭에서 New Issue 버튼 클릭
+2. Github 이슈 탭에서 `New Issue` 버튼 클릭
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/1ee4a33e-0509-4db0-ad5f-53c188a69257)
 
