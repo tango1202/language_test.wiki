@@ -17,7 +17,7 @@ git config --global user.name "myname"
 # 이미지에 강조 추가 필요
 ![image](https://github.com/tango1202/language_test/assets/133472501/4e4cfd29-c92f-4821-b4b6-5bd0025e9379)
 
-4. .vscode폴더의 json 파일들과 exe 파일은 관리할 필요가 없으므로, `.gitignore`파일에 작성하여 제외시킵니다. 파일 본문에 하기 내용을 입력하고 저장합니다.(`.gitignore`파일은 꼭 git에서 관리하는 root 폴더에 작성해야 합니다.)
+4. .vscode폴더의 json 파일들과 exe 파일은 관리할 필요가 없으므로, `.gitignore`파일에 작성하여 제외시킵니다. 파일 본문에 하기 내용을 입력하고 저장합니다.(`.gitignore`파일은 꼭 Git에서 관리하는 root 폴더에 작성해야 합니다.)
 
 ```ini
 .vscode/
@@ -50,7 +50,7 @@ git config --global user.name "myname"
 
 # 수정 파일 비교
 
-1. `main.cpp` 파일을 하기와 같이 수정하고 저장합니다. 이때 파일탭 상단에 `M`이 표시됩니다.(Modified 되었다는 표시입니다.) 또한 `Source Control`에서 `main.cpp` 파일을 선택하면, 수정된 코드를 비교하여 확인할 수 있습니다.(왼쪽은 commit된 곳의 파일, 오른쪽은 현재 Working Tree에서 수정된 파일)
+1. `main.cpp` 파일을 하기와 같이 수정하고 저장합니다. 이때 파일탭 상단에 `M`이 표시됩니다.(Modified 되었다는 표시입니다.) 또한 `Source Control`에서 `main.cpp` 파일을 선택하면, 수정된 코드를 비교하여 확인할 수 있습니다.(왼쪽은 커밋된 파일, 오른쪽은 현재 Working Tree에서 수정된 파일)
 
 ```cpp
 #include <iostream>
@@ -61,6 +61,8 @@ int main() {
     return 0;
 }
 ```
+
+# 이미지 강조
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/725e89fd-2eec-43cd-b99d-4af27b2390a7)
 
