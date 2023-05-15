@@ -17,7 +17,7 @@ git config --global user.name "myname"
 # 이미지에 강조 추가 필요
 ![image](https://github.com/tango1202/language_test/assets/133472501/4e4cfd29-c92f-4821-b4b6-5bd0025e9379)
 
-4. .vscode폴더의 json 파일들과 exe 파일은 관리할 필요가 없으므로, `.gitignore`파일에 작성하여 제외시킵니다. 파일 본문에 하기 내용을 입력하고 저장합니다.(이때 `.gitignore`파일은 꼭 git에서 관리하는 root 폴더에 작성해야 합니다.)
+4. .vscode폴더의 json 파일들과 exe 파일은 관리할 필요가 없으므로, `.gitignore`파일에 작성하여 제외시킵니다. 파일 본문에 하기 내용을 입력하고 저장합니다.(`.gitignore`파일은 꼭 git에서 관리하는 root 폴더에 작성해야 합니다.)
 
 ```ini
 .vscode/
