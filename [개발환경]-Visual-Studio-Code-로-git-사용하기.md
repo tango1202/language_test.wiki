@@ -3,7 +3,7 @@ Git 을 설치했다면 Visual Studio Code에서 `TERMINAL`과 UI를 통해 Git�
 
 # Git 초기화
 
-1. Git을 `commit` 하기 위해선 `user.email`과 `user.name`설정이 필요합니다. 설정되지 않았다면, `TERMINAL`에 하기와 같이 입력합니다.
+1. Git을 커밋 하기 위해선 `user.email`과 `user.name`설정이 필요합니다. 설정되지 않았다면, `TERMINAL`에 하기와 같이 입력합니다.
 
 ```ini
 git config --global user.email "xxx@xxx.com"
@@ -79,7 +79,7 @@ int main() {
 
 # GitLens 사용
 
-1. Extension 에서 GitLens를 검색하여 install 합니다.
+1. `Extension` 에서 `GitLens`를 검색하여 `install` 합니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/959d9ba0-9b3b-4e36-82df-19280e6a9a38)
 
@@ -90,7 +90,7 @@ int main() {
 
 # Git History 사용
 
-1. Extension 에서 Git History를 검색하여 install 합니다.
+1. `Extension` 에서 `Git History`를 검색하여 `install` 합니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/10d0bff3-f177-4a00-9744-7d7df2009630)
 
