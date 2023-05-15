@@ -141,7 +141,7 @@ ___
 
 ![오드리햅번](https://github.com/tango1202/language_test/assets/133472501/0458fe7b-94e1-47af-bf34-c3a6403d7faa)
 
-**Github 그림삽입 팁**
+**Github 그림 삽입 팁**
 
 실제 이미지를 등록하기 위해 URL을 작성하는게 쉽지는 않습니다. 이럴때 Github의 이슈 페이지를 활용하면 손쉽게 이미지를 wiki에 삽입할 수 있습니다.
 
