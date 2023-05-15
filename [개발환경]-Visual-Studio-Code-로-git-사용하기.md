@@ -67,13 +67,13 @@ int main() {
 ![image](https://github.com/tango1202/language_test/assets/133472501/725e89fd-2eec-43cd-b99d-4af27b2390a7)
 
 
-2. `TERMINAL`에서 git 관련 명령들을 그대로 사용할 수 있습니다. 수정된 main.cpp 파일 정보가 보입니다.
+2. `TERMINAL`에서 `git status`를 합니다. main.cpp 의 상태가 `Modified` 입니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/e477e518-4afb-4c34-adc5-d2f407dae8bb)
 
 # Git 커밋 되돌리기
 
-1. `Source Control/...메뉴/Commit/Undo Last Commit`을 사용하면 직전 Commit을 취소할 수 있습니다. `revert`처럼 이전 커밋 상태로 전환하는게 아니라, 커밋 명령을 취소한 상태(staged로 상태 전환)이어서 비교적 안전하고, 커밋 관리도 깔끔하게 할 수 있습니다.
+1. `Source Control/...메뉴/Commit/Undo Last Commit`을 사용하면 직전 커밋을 취소할 수 있습니다. `revert`처럼 이전 커밋 상태로 전환하는게 아니라, 커밋 명령을 취소한 상태(staged로 상태 전환)이어서 비교적 안전하고, 커밋 관리도 깔끔하게 할 수 있습니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/b148ca5d-ff35-4698-8e2d-93e2955cbad1)
 
@@ -94,11 +94,11 @@ int main() {
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/10d0bff3-f177-4a00-9744-7d7df2009630)
 
-2. `View\Command Palette`(Ctrl+Shift+P) 를 실행하고, Git View History(git log)를 실행합니다. 그러면, 하기와 같이 커밋 목록이 표시되고, 특정 커밋을 선택하면, 커밋된 파일 목록이 나타납니다.
+2. `View\Command Palette`(Ctrl+Shift+P) 를 실행하고, `Git View History(git log)`를 실행합니다. 그러면, 하기와 같이 커밋 목록이 표시되고, 특정 커밋을 선택하면, 커밋된 파일 목록이 나타납니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/b335f816-65c3-4e3f-870b-87226b4513a6)
 
-3. 하기 메뉴를 통해 파일 내용 보기(View), 작업공간 파일(Working Tree)과 비교하기(Workspace)등을 수행할 수 있습니다.
+3. 하기 메뉴를 통해 파일 내용 보기(`View`), 작업공간 파일(Working Tree)과 비교하기(`Workspace`)등을 수행할 수 있습니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/08e132fc-4c57-46d2-8cee-18fe450d4553)
 
