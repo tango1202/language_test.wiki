@@ -70,7 +70,7 @@ int main() {
 ![image](https://github.com/tango1202/language_test/assets/133472501/703fe678-4f8f-46bd-860b-aae56c1d4f4c)
 
 
-# C++ 관련 추가 설정
+# C++ 속성 설정
 
 1. `View/Command Palette`(Ctrl+Shift+P) 실행후  `C/C++ : Edit Configurations(UI)`을 실행합니다. 
 2. `C++ standard`를 `C++23`으로 변경합니다.
