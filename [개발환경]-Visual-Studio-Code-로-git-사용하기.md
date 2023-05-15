@@ -73,7 +73,7 @@ int main() {
 
 # Git 커밋 되돌리기
 
-1. `Source Control/...메뉴/Commit/Undo Last Commit`을 사용하면 직전 커밋을 취소할 수 있습니다. `revert`처럼 이전 커밋 상태로 전환하는게 아니라, 커밋 명령을 취소한 상태(staged로 상태 전환)로 전환하는 것이어서, 비교적 안전하고 커밋 관리도 깔끔하게 할 수 있습니다.
+1. `Source Control/...메뉴/Commit/Undo Last Commit`을 사용하면 직전 커밋을 취소할 수 있습니다. `revert`처럼 이전 커밋 상태로 전환하는게 아니라, 커밋 명령을 취소한 상태로 전환(staged로 상태 전환)하는 것이어서, 비교적 안전하고 커밋 관리도 깔끔하게 할 수 있습니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/b148ca5d-ff35-4698-8e2d-93e2955cbad1)
 
