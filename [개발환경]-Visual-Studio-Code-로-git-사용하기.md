@@ -46,7 +46,7 @@ git config --global user.name "myname"
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/7e818160-f33b-4bea-82b7-8d68f5206ab2)
 
-4. `main.cpp` 도 커밋(main 파일 커밋입니다. 로 메시지 입력)하고 나면, 하기와 같이 `Source Control`의 관리 대상 파일들이 모두 사라집니다.
+4. `main.cpp` 도 커밋하고 나면, 하기와 같이 `Source Control`의 관리 대상 파일들이 모두 사라집니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/f85a16a1-7b3c-4924-a6d3-d45241238fba)
 
