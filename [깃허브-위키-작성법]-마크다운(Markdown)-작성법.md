@@ -135,11 +135,11 @@ ___
 # 그림
 `[ALTText](URL)`로 그림 표시에 오류가 있을 때 대신 표시되는 ALTText와 실제 이미지가 있는 URL을 기재합니다.
 ```markdown
-![오드리햅번](https://github.com/tango1202/cppTest/assets/133472501/e65b943b-ac7c-4fb5-b191-59b8c46aa041)
+![오드리햅번](https://github.com/tango1202/language_test/assets/133472501/0458fe7b-94e1-47af-bf34-c3a6403d7faa)
 ```
 **결과**
 
-![오드리햅번](https://github.com/tango1202/cppTest/assets/133472501/e65b943b-ac7c-4fb5-b191-59b8c46aa041)
+![오드리햅번](https://github.com/tango1202/language_test/assets/133472501/0458fe7b-94e1-47af-bf34-c3a6403d7faa)
 
 **Github 그림삽입 팁**
 
@@ -149,11 +149,11 @@ ___
 
 2. Github 이슈 탭에서 New Issue 버튼 클릭
 
-![image](https://github.com/tango1202/cppTest/assets/133472501/a3dd0a03-e12f-439d-8d7a-3bb8371baf1d)
+![image](https://github.com/tango1202/language_test/assets/133472501/1ee4a33e-0509-4db0-ad5f-53c188a69257)
 
 3. 이슈 내용 입력란에 클립보드의 이미지 복사하면 Github에 등록된 이미지의 URL이 표시됨
 
-![image](https://github.com/tango1202/cppTest/assets/133472501/658e4f85-fc2f-42f4-8fd6-8d673d8c36ff)
+![image](https://github.com/tango1202/language_test/assets/133472501/3c5ae0d5-72a1-4a32-84fa-99e2b3b6d446)
 
 4. 해당 URL을 마크다운에 작성
 
