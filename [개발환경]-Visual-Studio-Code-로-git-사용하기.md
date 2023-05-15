@@ -83,7 +83,7 @@ int main() {
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/959d9ba0-9b3b-4e36-82df-19280e6a9a38)
 
-2. 그러면 `Source Control` 에 하기와 같이 다양한 메뉴가 표시됩니다. `COMMITS`에서 'Show Commit Graph`를 실행하여, 커밋 상황을 확인 할 수 있습니다.
+2. 그러면 `Source Control` 에 하기와 같이 다양한 메뉴가 표시됩니다. `COMMITS`에서 `Show Commit Graph`를 실행하여, 커밋 상황을 확인 할 수 있습니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/c25a7e1d-e03d-4dbb-8161-5311a1458fdb)
 
