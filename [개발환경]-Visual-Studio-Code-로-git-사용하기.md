@@ -67,7 +67,7 @@ int main() {
 ![image](https://github.com/tango1202/language_test/assets/133472501/725e89fd-2eec-43cd-b99d-4af27b2390a7)
 
 
-2. `TERMINAL`에서 `git status`를 합니다. main.cpp 의 상태가 `Modified` 입니다.
+2. `TERMINAL`에서 `git status`를 실행하여 상태를 확인할 수 있습니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/e477e518-4afb-4c34-adc5-d2f407dae8bb)
 
