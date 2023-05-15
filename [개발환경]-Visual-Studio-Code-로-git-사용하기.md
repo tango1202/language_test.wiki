@@ -9,7 +9,7 @@ Git 을 설치했다면 Visual Studio Code에서 `TERMINAL`과 UI를 통해 Git�
 git config --global user.email "xxx@xxx.com"
 git config --global user.name "myname"
 ```
-2. Visual Studio에서 git 관리할 폴더를 열고, `Source Control\Initialize Repository`을 실행합니다.
+2. Visual Studio에서 Git으로 관리할 폴더를 열고, `Source Control\Initialize Repository`을 실행합니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/bcc5faf8-6544-46b1-b24f-28472efe9b62)
 
@@ -17,9 +17,7 @@ git config --global user.name "myname"
 # 이미지에 강조 추가 필요
 ![image](https://github.com/tango1202/language_test/assets/133472501/4e4cfd29-c92f-4821-b4b6-5bd0025e9379)
 
-4. .vscode폴더의 json 파일들과 exe 파일은 관리할 필요가 없으므로, `.gitignore`에 작성하여 제외시킵니다. `EXPLORER` 에서 `New File`(
-![image](https://github.com/tango1202/language_test/assets/133472501/4a8f190a-134f-4f5e-bc5e-a3b43828e4e5)
-) 을 선택하여 새파일을 생성합니다. 파일명을 `.gitignore`로 작성 하고, 파일 본문에는 하기 내용을 입력합니다. 작업을 마쳤으면 저장합니다.(이때 `.gitignore`파일은 꼭 git에서 관리하는 root 폴더에 작성해야 합니다.)
+4. .vscode폴더의 json 파일들과 exe 파일은 관리할 필요가 없으므로, `.gitignore`파일에 작성하여 제외시킵니다. 파일 본문에 하기 내용을 입력하고 저장합니다.(이때 `.gitignore`파일은 꼭 git에서 관리하는 root 폴더에 작성해야 합니다.)
 
 ```ini
 .vscode/
