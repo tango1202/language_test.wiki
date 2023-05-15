@@ -1,9 +1,9 @@
 # 개요
-git 을 설치했다면 Visual Studio Code에서 UI를 통해 git을 사용할 수 있습니다.
+Git 을 설치했다면 Visual Studio Code에서 `TERMINAL`과 UI를 통해 Git을 사용할 수 있습니다.
 
 # Git 초기화
 
-1. git을 `commit` 하기 위해선 `user.email`과 `user.name`설정이 필요합니다. 설정되지 않았다면, `TERMINAL`에 하기와 같이 입력합니다.
+1. Git을 `commit` 하기 위해선 `user.email`과 `user.name`설정이 필요합니다. 설정되지 않았다면, `TERMINAL`에 하기와 같이 입력합니다.
 
 ```ini
 git config --global user.email "xxx@xxx.com"
