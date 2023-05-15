@@ -1,7 +1,7 @@
 # 개요
 git 을 설치했다면 Visual Studio Code에서 UI를 통해 git을 사용할 수 있습니다.
 
-# Git 초기화 및 기본 사용
+# Git 초기화
 
 1. git을 `commit` 하기 위해선 `user.email`과 `user.name`설정이 필요합니다. 설정되지 않았다면, `TERMINAL`에 하기와 같이 입력합니다.
 
@@ -32,6 +32,7 @@ git config --global user.name "myname"
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/a63e853b-a7f6-4c86-b04b-d5b14d412a7b)
 
+# Git add
 6. 파일을 `staged`상태로 전환하는 `add`를 하기 위해서는 파일 옆의 `+` 버튼을 클릭합니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/10e2bb47-4df0-4c3d-b430-a773001534ba)
