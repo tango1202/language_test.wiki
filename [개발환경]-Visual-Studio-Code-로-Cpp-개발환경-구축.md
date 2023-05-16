@@ -67,7 +67,7 @@ int main() {
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/cf70d9fc-376a-4667-932e-02b89f701aa5)
 
-6. `.vscode`에는 `task.json`파일이 있고, `g++.exe`로 `Run`하기위한 정보들이 포함됩니다.
+6. `.vscode`에는 `task.json`파일이 있고, `g++.exe`로 컴파일 및 디버깅 하기 위한 정보들이 포함됩니다.
 
 ![image](https://github.com/tango1202/language_test/assets/133472501/703fe678-4f8f-46bd-860b-aae56c1d4f4c)
 
