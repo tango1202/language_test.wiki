@@ -21,7 +21,7 @@ Visual Studio Code 에서 C++ 을 사용하려면, MinGW(GNU C++)와 C/C++ Exten
 ![image](https://github.com/tango1202/cppTest/assets/133472501/ded4f1af-f97e-4d2f-9b6e-5d73b9557449)
 ![image](https://github.com/tango1202/cppTest/assets/133472501/f465e21e-c383-4d8f-b2d5-c247339c558c)
 
-5. `제어판 / 시스템 환경 변수 편집`(sysdm.cpl) 을 실행하여 대화상자에서 `환경변수` 버튼을 클릭하여 `Path` 에 `MinGW/bin` 폴더를 추가합니다.
+5. `제어판/시스템 환경 변수 편집`(sysdm.cpl) 을 실행하여 대화상자에서 `환경변수` 버튼을 클릭하여 `Path` 에 `MinGW/bin` 폴더를 추가합니다.
 
 ![image](https://github.com/tango1202/cppTest/assets/133472501/a9b07170-4305-4f08-9ff2-6e12a5dc1c28)
 ![image](https://github.com/tango1202/cppTest/assets/133472501/6562f7ac-6204-46d9-bccc-12aa90b895ff)
